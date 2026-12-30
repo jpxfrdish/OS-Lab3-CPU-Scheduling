@@ -1,0 +1,21 @@
+EARLIEST DEADLINE FIRST (EDF) SCHEDULING
+
+Gantt Chart:
+| T1 (0-1) | T2 (1-2) | T3 (2-4) | T1 (4-5) | T2 (5-6) | IDLE (6-8) | T1 (8-9) | IDLE (9-10) | T2 (10-11) | T3 (11-12) | T1 (12-13) | T3 (13-14) | IDLE (14-15) | T2 (15-16) | T1 (16-17) | IDLE (17-20) |
+
+Task Instance Results:
+T1 | Release: 0 | Deadline: 4 | Status: MET
+T1 | Release: 4 | Deadline: 8 | Status: MET
+T1 | Release: 8 | Deadline: 12 | Status: MET
+T1 | Release: 12 | Deadline: 16 | Status: MET
+T1 | Release: 16 | Deadline: 20 | Status: MET
+T2 | Release: 0 | Deadline: 5 | Status: MET
+T2 | Release: 5 | Deadline: 10 | Status: MET
+T2 | Release: 10 | Deadline: 15 | Status: MET
+T2 | Release: 15 | Deadline: 20 | Status: MET
+T3 | Release: 0 | Deadline: 10 | Status: MET
+T3 | Release: 10 | Deadline: 20 | Status: MET
+
+CPU Utilization: 65.00%
+Deadline Misses: 0
+EDF Utilization Test: PASS
